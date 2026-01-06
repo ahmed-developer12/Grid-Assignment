@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.parent{
+    display: grid;
+    grid-template-columns: 12rem 12rem 12rem 12rem 12rem 12rem 12rem 12rem 12rem;
+    grid-template-rows: 12rem 12rem 12rem 12rem 12rem 12rem 12rem 12rem;
+    gap: 15px;
+}
+.box{
+    background-color: aqua;
+}
+.box1{
+    grid-row-start: 1;
+    grid-row-end: 4;
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+.box5{
+   width: 16rem;    
+}
+.box7{
+    background-color: white;
+}
+.box10{
+    height: 16rem;
+}
+.box11{
+    height: 16rem;
+}
+.box12{
+    background-color: white;
+}
+.box13{
+    background-color: white;
+}
+.box14{
+    background-color: white;
+}
+.box15{
+    background-color: white;
+}
+.box18{
+    background-color: white;
+}
+.box19{
+    background-color: white;
+}
+.box20{
+    width: 16rem;
+}
+.box22{
+    width: 16rem;
+}
+.box25{
+    height: 16rem;
+}
+.box26{
+    width: 16rem;
+}
+.box30{
+    width: 16rem;
+}
+.box37{
+    height: 16rem;
+}
+.box42{
+     width: 16rem;
+}
+
+
+ 
